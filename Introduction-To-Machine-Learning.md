@@ -20,6 +20,15 @@ Inductive learning = Learning from experience.
   - Learning control
 
 
+## Machine Learning Tasks
+
+|Task|Meansure| Comment
+----|----|----
+Classification| error
+Regression | error | prediction error
+Clustering | 
+Association |
+
 
 
 
