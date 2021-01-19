@@ -1,10 +1,17 @@
-# What is machine learning?
+https://nptel.ac.in/courses/106/106/106106139/
+
+
+# Introduction To Machine Learning
+
+## Brief Introduction To Machine Learning
+
+### What is machine learning?
  " ... agent is said to learn from experience with respect to some class of tasks, and a performance measure P, if [the learners] performance at tasks in the class, as measured by P, improves with experience."  **Tom Michael 1997**
 
 Inductive learning = Learning from experience.
 
 
-## ML Paradigms
+### ML Paradigms
 
 * Supervised Learning :
    - Learn an input and output map
@@ -20,7 +27,7 @@ Inductive learning = Learning from experience.
   - Learning control
 
 
-## Machine Learning Tasks
+### Machine Learning Tasks
 
 |Task|Meansure| Comment
 ----|----|----
@@ -30,7 +37,7 @@ Clustering | Scatter / Purity | how spread out points are that belong to the sam
 Association | support/ confidence | 
 Reinforcement | cost/reward | Cost for controlling the system
 
-## Challenges
+### Challenges
 * How good is a model?
 * How do I choose a model?
 * Do I have enough data?
@@ -43,6 +50,23 @@ Reinforcement | cost/reward | Cost for controlling the system
   - How should I represent age? As a number, or as young, middle age, old?
 
 
+
+## Supervised Learning 
+  Classification
+   
+   Example:
+           Predicting if a customer will buy a computer based on income.
+           Now add age as a factor
+           Now add gender
+
+
+  Inductive bias:
+  
+Regression / Prediction:
+
+   Continuous output
+    
+  
 
 
 
